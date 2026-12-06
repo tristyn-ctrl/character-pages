@@ -9,8 +9,8 @@ const nextButton = document.getElementById("next-btn");
 
 async function LoadPage() {
     try {
-        const url = "https://rickandmortyapi.com/api/character";
-        //const url = `https://rickandmortyapi.com/api/character?page=${page}`;
+        //const url = "https://rickandmortyapi.com/api/character";
+        const url = `https://rickandmortyapi.com/api/character?page=${page}`;
         results.textContent = "";
 
         statusText.textContent = "Loading...";
@@ -35,6 +35,19 @@ async function LoadPage() {
         "Could not reach the Rick and Morty API. Check internet.";
     }
 }
+
+function nextPage() {
+    page = page + 1;
+    LoadPage();
+}
+nextButton.addEventListener("click", nextPage);
+
+function prevPage() {
+page = page-1;
+LoadPage();
+}
+prevButton.addEventListener("click", prevPage);
+
 
 function showCards(characters) {
 characters.forEach(function(character){
