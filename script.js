@@ -18,7 +18,7 @@ async function LoadPage() {
         const response = await fetch(url);
 
         if (!response.ok) {
-    statusText.textContent =`Something went wrong (status ${response.status})
+    statusText.textContent =`Something went wrong (status ${response.status})`;
             return;
         }
 
