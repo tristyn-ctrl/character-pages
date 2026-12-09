@@ -27,7 +27,7 @@ async function LoadPage() {
     let totalPages = Math.ceil(data.info.count / 20);
     console.log(totalPages);
     pageLabel.textContent = `Page ${page} of ${totalPages}`;
-    nextButton.disabled = page === 42;
+    nextButton.disabled = page === totalPages;
     prevButton.disabled = page === 1;
 
     statusText.textContent = "";
@@ -70,7 +70,7 @@ picture.className = "img-fluid rounded  mb-2";
 card.appendChild(picture);
 
 const name = document.createElement("h3");
-name.className = "h-6";
+name.className = "h6";
 name.textContent = character.name;
 
 card.appendChild(name);

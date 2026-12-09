@@ -1,10 +1,10 @@
 # character-pages
 
 ## API 
-https://rickandmortyapi.com/api/character?page=1
+The Rick and Morty API
 ## How paging works
-- page says which page to send
--It adds 1 to page
-- let totalPages = Math.ceil(data.info.count / 20); We disabled the buttons when the page reaches a certain number.
+- The ?page= in the URL says which page to send.
+-The page variable adds 1 to page when someone clicks it.
+- The code knows there are 42 pages by let totalPages = Math.ceil(data.info.count / 20);Buttons stop at the end because we disabled the buttons when the page reaches a certain number.
 ## Live site
 https://tristyn-ctrl.github.io/character-pages/
